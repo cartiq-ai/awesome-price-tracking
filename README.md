@@ -22,6 +22,7 @@ Automated visits to shops may be restricted by their terms of service. Check the
 ## Self-hosted price trackers
 
 - [Flight Finder](https://github.com/affromero/flight-finder) - Self-hosted app that tracks flight, hotel and car rental prices, with alerts and price history.
+- [Price Buddy for Home Assistant](https://github.com/jjprz/home-assistant-price-buddy) - Home Assistant integration that creates one sensor per PriceBuddy product and fires price-change events.
 - [PriceBuddy](https://github.com/jez500/pricebuddy) - Self-hosted web app that checks product pages on a schedule, keeps price history across stores and sends notifications.
 - [Pricecious](https://github.com/ds-sebastian/pricecious) - Self-hosted price and stock tracker that reads structured data first and falls back to browser rendering and a vision model.
 - [PriceLens](https://github.com/wuliao00/PriceLens) - Local-first price comparison tool that shows cross-store price history for JD, Taobao and Pinduoduo products, with an Android app, a Windows app and a browser extension.
