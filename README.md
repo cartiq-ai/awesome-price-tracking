@@ -35,6 +35,7 @@ Automated visits to shops may be restricted by their terms of service. Check the
 - [Heisse Preise (Denmark)](https://github.com/Herover/heissepreise) - Danish adaptation of Heisse Preise that also tracks changes in pack size.
 - [Hot Prices AU](https://github.com/Javex/hotprices-au) - Daily price history for the two largest Australian grocery chains, based on Heisse Preise.
 - [MarketplacesGoodsTracker](https://github.com/TimNekk/MarketplacesGoodsTracker) - Tracker for price and stock of products on the Ozon and Wildberries marketplaces.
+- [Ozon & Wildberries Price Watch](https://github.com/mpdata-dev/ozon-wb-price-watch) - Telegram bot run on a GitHub Actions schedule that reports price drops and restocks of products on Ozon and Wildberries, using data from the MPData API (needs an API key).
 - [price-tracker-bot](https://github.com/chen-tf/price-tracker-bot) - Telegram bot that sends price-drop and back-in-stock alerts for products on the Taiwanese shop momo.
 - [PriceDive](https://github.com/DAILtech/PriceDive) - Python price tracker for Taobao, JD and Pinduoduo that flags prices raised before a promotion.
 - [Trader Joe's price tracking](https://github.com/cmoog/traderjoes) - Daily price tracker for one Trader Joe's store, with a public site and a downloadable price history.
